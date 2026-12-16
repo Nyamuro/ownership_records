@@ -4,6 +4,18 @@ Below are all original works timestamped on-chain and cryptographically signed.
 
 ---
 
+## 🎵 NewSong261215 by NYAMURO
+
+🔗 NFT Metadata (IPFS): https://ipfs2.seadn.io/ipfs/bafybeie3st6kokao526mqmxybpyhzfzv74do7tbbxgrk6t2sthnbk5pguy/66
+
+🧾 Proof Archive (ZIP): https://arweave.net/sslbRnwjOVivU04X0qWyHhpSecKvz0jBHqKJUvNPH8I
+
+🧠 MetaData Transaction (Arweave JSON): https://arweave.net/R6u3Q5aPOKR4tqnxel0sE4NADOgGVqY6h6YaxZMzAUY
+
+🖋️ Artist Signature: ca235a94a9af18272a149719a1acc88464bc47d0f710a8875fee9ed984e8c81e
+
+---
+
 ## 🎵 NewSong261103e-261111v2 by NYAMURO
 
 🔗 NFT Metadata (IPFS): https://ipfs2.seadn.io/ipfs/bafybeid6u5qu7ajpbfaidzd6j6p6qlkwyzsq675jtlbcygtkujio77nqzm/65
